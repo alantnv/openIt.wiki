@@ -1,4 +1,4 @@
-* [DevTools](https://github.com/alantnv/openIt/wiki/DevTools)
+* [Инструменты и библиотеки](https://github.com/alantnv/openIt/wiki/Tools-and-libs)
 * Code style
   * [Выражения](https://github.com/alantnv/openIt/wiki/Expressions)
   * [Соглашения об именовании](https://github.com/alantnv/openIt/wiki/Naming-conventions)
