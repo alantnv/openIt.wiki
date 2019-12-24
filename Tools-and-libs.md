@@ -3,3 +3,4 @@
 
 # Расширения
 [CppTripleSlash](https://marketplace.visualstudio.com/items?itemName=tcbhat.CppTripleSlash-xmldoccommentsforc)
+[PVS-Studio](https://www.viva64.com/ru/pvs-studio/)
