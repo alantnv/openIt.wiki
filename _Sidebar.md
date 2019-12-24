@@ -3,3 +3,4 @@
   * [Выражения](https://github.com/alantnv/openIt/wiki/Expressions)
   * [Соглашения об именовании](https://github.com/alantnv/openIt/wiki/Naming-conventions)
   * [Файлы](https://github.com/alantnv/openIt/wiki/Files)
+  * [Оформление и комментарии](https://github.com/alantnv/openIt/wiki/Formalization-and-comments)
